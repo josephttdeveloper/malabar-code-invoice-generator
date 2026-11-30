@@ -7,6 +7,11 @@ Bulk CSV-to-PDF invoice generator built in Python using `fpdf2` with `config.jso
 - Customize branding, layout, and invoice settings via `config.json`
 - Runs locally in Python without external paid cloud dependencies
 
+- ## Sample Output
+
+![Sample Invoice Output](<Sample Invoice Output.png>)
+
+
 ## Quick Configuration (`config.json`)
 ```json
 {
